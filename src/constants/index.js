@@ -25,7 +25,10 @@ const navIcons = [
         id: 2,
         img: "public/icons/search.svg",
     },
-
+    {
+        id: 3,
+        img: "public/icons/search.svg",
+    },
     {
         id: 4,
         img: "public/icons/mode.svg",
