@@ -6,7 +6,7 @@ const Navbar = () => {
         <nav>
             <div>
                 <img src="public/images/logo.svg" alt="logo" />
-                <p class="font-bold">My Portfolio</p>
+                <p className="font-bold">My Portfolio</p>
                 <ul>
                     {navLinks.map(({id, name}) => (
                         <li key={id}>
